@@ -52,6 +52,14 @@ export default async function HomePage() {
           ))}
         </ul>
         <p>
+          議員定数は13人で、現在数13人・欠員0人です（令和8年4月1日現在）。
+        </p>
+        <p>
+          <a href="https://www.town.shikama.miyagi.jp/material/files/group/15/gikaigaiyouR8.pdf">
+            令和8年度色麻町議会の概要（PDF・外部リンク）
+          </a>
+        </p>
+        <p>
           <a href="https://www.town.shikama.miyagi.jp/">
             色麻町公式サイト（外部リンク）
           </a>
